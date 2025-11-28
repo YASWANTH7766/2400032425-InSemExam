@@ -1,0 +1,84 @@
+/* Main container */
+.app-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 20px;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  background: #fdfdfd;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* Title */
+.title {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Input section */
+.input-section {
+  display: flex;
+  gap: 8px;
+}
+
+.input-section input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.input-section button {
+  padding: 10px 16px;
+  border: none;
+  background: #222;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.input-section button:hover {
+  background: #444;
+}
+
+/* Task list */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+  text-align: left;
+}
+
+/* Task item */
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Task text */
+.task span {
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.task span.done {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Delete button */
+.delete-btn {
+  border: none;
+  background: transparent;
+  color: #ff5a5a;
+  font-size: 16px;
+  cursor: pointer;
+}
+.delete-btn:hover {
+  color: red;
+}
